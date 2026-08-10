@@ -24,9 +24,9 @@
   --accent-glow: rgba(245, 197, 24, 0.35);
   --amber: #d4891a;
 
-  --font-display: "Space Grotesk", sans-serif;
-  --font-body: "Inter", sans-serif;
-  --font-mono: "JetBrains Mono", monospace;
+  --font-display: "Roboto", sans-serif;
+  --font-body: "Roboto", sans-serif;
+  --font-mono: "Roboto", monospace;
 
   --radius-sm: 10px;
   --radius-md: 16px;

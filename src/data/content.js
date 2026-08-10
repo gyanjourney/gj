@@ -20,10 +20,14 @@ export const about = {
   'To preserve, promote, and simplify India\'s spiritual heritage through authentic podcasts, educational content, and meaningful storytelling.',
     // 'To  inspire people to explore, learn, and grow by sharing meaningful knowledge that sparks curiosity and broadens perspectives.',
   learn: [
-    { icon: 'book-open', text: 'Sanatan Dharma & Bhagavad Gita' },
-    { icon: 'star', text: 'Astrology, Vastu & Numerology' },
+    { icon: 'Shell', text: 'Spirituality & Philosophy' },
+    { icon: 'briefcase-business', text: 'Business & Entrepreneurship' },
     { icon: 'heart', text: 'Ayurveda & Holistic Wellness' },
     { icon: 'landmark', text: 'Temple History & Spiritual Heritage' },
+    { icon: 'lightbulb', text: 'Psychology & Human Behavior' },
+    { icon: 'bot', text: 'Artificial Intelligence & Innovation' },
+    {icon: 'mic', text: 'Podcasts, Articles & Documentaries' },
+    
   ],
 }
 
@@ -70,9 +74,9 @@ export const videos = [
 // Categories removed — this site version does not display categories
 
 export const stats = [
-  { target: 55300, suffix: '+', label: 'Subscribers', icon: 'Users' },
-  { target: 456, suffix: '', label: 'Total Videos', icon: 'Play' },
-  { target: 6400000, suffix: '+', label: 'Total Views', icon: 'Eye' },
+  { target: 55700, suffix: '', label: 'Subscribers', icon: 'Users' },
+  { target: 470, suffix: '', label: 'Total Videos', icon: 'Play' },
+  { target: 13694664, suffix: '', label: 'Total Views', icon: 'Eye' },
 ]
 
 export const testimonials = [

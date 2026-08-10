@@ -1,3 +1,4 @@
+'use client'
 import {
   Code, Network, Cpu, Terminal, SquareCode, Hexagon, Atom,
   GraduationCap, Target, Brain, Compass, Zap, Lightbulb,
