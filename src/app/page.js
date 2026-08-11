@@ -1,4 +1,3 @@
-import Preloader from "@/components/Preloader";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
@@ -14,8 +13,6 @@ import { channel, about, videos, stats, testimonials, socials } from "@/data/con
 export default function Home() {
   return (
     <>
-      <Preloader />
-
       <Navbar channel={channel} />
 
       <main id="main-content">

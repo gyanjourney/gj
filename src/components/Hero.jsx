@@ -13,7 +13,7 @@ export default function Hero({ channel }) {
       <div className="container gj-hero-inner">
         {/* <Reveal className="gj-hero-logo"> */}
           {/* <div className="gj-logo-ring"> */}
-            <Image src={channel.logo} alt={`${channel.name} logo`} width={150} height={150} priority />
+            {/* <Image src={channel.logo} alt={`${channel.name} logo`} width={150} height={150} priority /> */}
           {/* </div> */}
         {/* </Reveal> */}
 

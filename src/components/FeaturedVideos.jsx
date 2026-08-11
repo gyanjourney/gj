@@ -12,9 +12,9 @@ export default function FeaturedVideos({ videos }) {
       <div className="container">
         <Reveal as="p" className="gj-eyebrow">{"Featured videos"}</Reveal>
         <Reveal as="h2" className="gj-section-title">Featured Episodes</Reveal>
-        <Reveal as="p" className="gj-section-sub text-center gj-mx-auto">
+        {/* <Reveal as="p" className="gj-section-sub text-center gj-mx-auto">
           Selected episodes from Gyan Journeyshort descriptions below. Click any video to open it in a focused player.
-        </Reveal>
+        </Reveal> */}
 
         <div className="gj-video-grid">
           {videos.map((video, i) => (
